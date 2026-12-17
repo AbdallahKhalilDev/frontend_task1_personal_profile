@@ -1,0 +1,25 @@
+أسئلة إضافية:
+
+1. ما الفرق بين HTML وCSS؟
+
+html : هو لبناء هيكل الموقع و محتوياته.
+css :  يستخدم لتصميم الموقع مثل الألوان و الأشكال
+
+
+2. ما الفرق بين Class وID؟
+class is used for many elements for css styling
+id is used on only one element for commonly used in javascript
+
+3. ما وظيفة Flexbox؟
+
+to arrange items vertically or horizontaly 
+
+4. ما الفرق بين Margin وPadding؟
+
+padding is the space between the element content and its borders
+margin is the space between the element border and the elements around it
+
+5. ما المقصود بـ Responsive Design؟
+
+it means to make a page adapt to any size from small devices like phones to big devices like monitors and tvs
+so that every element can be seen correctly.

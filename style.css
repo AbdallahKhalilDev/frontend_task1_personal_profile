@@ -1,0 +1,184 @@
+/* Global CSS */
+:root {
+    --primary: #004df5;
+    --primary-dark: #00a7f5;
+    --bg: #cfe1ff;
+    --card-bg: #ffffff;
+    --text: #100f11;
+    --text-light: #2a2a2a;
+    --chip-bg: #e6e7e9;
+    --radius: 20px;
+    --font: "Poppins", Arial, sans-serif;
+}
+
+/* Reset page */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font);
+    color: var(--text);
+    background: linear-gradient(135deg, var(--bg), #5b78ea);
+    line-height: 1.6;
+}
+
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 16px;
+}
+
+/* card */
+
+.card {
+    width: 100%;
+    max-width: 500px;
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 40px 32px;
+    box-shadow: 0 20px 50px rgba(108, 92, 231, 0.18);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+/* header */
+.card-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+/* image */
+.avatar {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit:contain;
+        border: 5px solid var(--chip-bg);
+    margin-bottom: 12px;
+}
+
+.name {
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+.title {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+/* ---------- Sections ---------- */
+.section-title {
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+    color: var(--text);
+}
+
+.about-text {
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+
+.skills {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 10px;
+}
+
+
+.skill {
+    background: var(--chip-bg);
+    color: var(--primary-dark);
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 8px 10px;
+    border-radius: 50px;
+
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    
+}
+
+.socials a {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--chip-bg);
+    color: var(--primary);
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+
+.socials a:hover {
+    background: var(--primary);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* contact email button */
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 14px 28px;
+    border-radius: 999px;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(108, 92, 231, 0.35);
+}
+
+
+
+/* responsive design for small devices*/
+@media (max-width: 480px) {
+    .card {
+        padding: 32px 20px;
+        gap: 22px;
+    }
+
+    .avatar {
+        width: 110px;
+        height: 110px;
+    }
+
+    .name {
+        font-size: 1.4rem;
+    }
+
+    .btn {
+        width: 100%;
+        
+    }
+}
